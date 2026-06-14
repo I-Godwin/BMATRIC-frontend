@@ -1,0 +1,52 @@
+frontend/
+├── index.html
+├── package.json
+├── vite.config.js
+├── tailwind.config.js
+├── postcss.config.js
+├── .env
+├── Dockerfile
+├── nginx.conf
+└── src/
+    ├── main.jsx
+    ├── App.jsx
+    ├── index.css
+    ├── lib/
+    │   ├── axios.js
+    │   └── utils.js
+    ├── store/
+    │   └── authStore.js
+    ├── hooks/
+    │   ├── useInfiniteScroll.js
+    │   └── useWebSocket.js
+    ├── components/
+    │   ├── ui/
+    │   │   ├── Button.jsx
+    │   │   ├── Card.jsx
+    │   │   ├── Dialog.jsx
+    │   │   ├── Toast.jsx
+    │   │   ├── Sheet.jsx
+    │   │   ├── Input.jsx
+    │   │   ├── Avatar.jsx
+    │   │   └── Badge.jsx
+    │   ├── Navbar.jsx
+    │   ├── PostCard.jsx
+    │   ├── EventCard.jsx
+    │   ├── BrandAdCard.jsx
+    │   ├── RSVPButton.jsx
+    │   ├── MarketplaceCard.jsx
+    │   ├── AIChatbot.jsx
+    │   └── CreatePostModal.jsx
+    └── pages/
+        ├── Landing.jsx
+        ├── Login.jsx
+        ├── Register.jsx
+        ├── VerifyCode.jsx
+        ├── CompleteRegistration.jsx
+        ├── Dashboard.jsx
+        ├── Feed.jsx
+        ├── Events.jsx
+        ├── EventDetail.jsx
+        ├── Marketplace.jsx
+        ├── BrandAds.jsx
+        └── BrandAnalytics.jsx
